@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CONNECTO</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="service_notification_channel_name">CONNECTO Active Link</string>
+    <string name="service_notification_channel_desc">Maintains encrypted wireless connection and file transfers with your Windows PC</string>
+    <string name="transfer_notification_channel_name">CONNECTO File Transfers</string>
+    <string name="transfer_notification_channel_desc">Progress and completion alerts for wireless file transfers</string>
+    <string name="pc_notification_channel_name">PC Notifications</string>
+    <string name="pc_notification_channel_desc">Real-time alerts forwarded from your Windows PC</string>
+</resources>
