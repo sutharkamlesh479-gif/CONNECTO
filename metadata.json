@@ -1,0 +1,6 @@
+{
+  "name": "CONNECTO",
+  "description": "Wireless Android to Windows PC connector for secure pairing, two-way chunked file transfers, real-time PC monitoring, clipboard sync, and authorized remote operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
