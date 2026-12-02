@@ -1,0 +1,53 @@
+2026-12-01 14:12:36 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=pair_approved | name=vivo vivo 1906 ip=192.168.55.95 fp=
+2026-12-01 14:12:38 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=file_view
+2026-12-01 14:12:38 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=file_view
+2026-12-01 14:12:52 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=vip_wake_policy | allowed=True
+2026-12-01 14:12:53 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=emergency_control_policy | allowed=True
+2026-12-01 14:14:02 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:14:20 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=vip_requested | scopes=['file_view', 'desktop_view', 'file_modify', 'file_delete', 'remote_input', 'power_control'] reason=Remote PC administration from my Android device
+2026-12-01 14:14:25 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=vip_approved | scopes=['file_view', 'desktop_view', 'file_modify', 'file_delete', 'remote_input', 'power_control']
+2026-12-01 14:14:31 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=medium control=False
+2026-12-01 14:14:34 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:14:34 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=medium control=True
+2026-12-01 14:15:31 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=False
+2026-12-01 14:15:31 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=medium control=False
+2026-12-01 14:15:32 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:15:35 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:15:38 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:17:04 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=activity_monitor
+2026-12-01 14:17:06 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=activity_monitor
+2026-12-01 14:17:08 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=activity_monitor
+2026-12-01 14:18:21 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=power_scheduled | action=restart delay=15s
+2026-12-01 14:18:36 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=power_executing | action=restart platform=win32
+2026-12-01 14:27:14 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=fs_delete_permanent | path=C:\Users\hp\Desktop\RAT\CONNECTO PRESERVE
+2026-12-01 14:27:32 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=fs_rename | from=C:\Users\hp\Desktop\RAT\worm-gpt\ai.html to=C:\Users\hp\Desktop\RAT\worm-gpt\Ui_ai.html
+2026-12-01 14:27:45 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=medium control=False
+2026-12-01 14:27:56 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:27:56 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=medium control=True
+2026-12-01 14:27:57 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=True
+2026-12-01 14:32:29 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:32:30 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:32:33 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:32:33 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=False
+2026-12-01 14:32:41 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:32:41 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=True
+2026-12-01 14:37:00 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:37:00 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:43:27 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=pair_approved | name=vivo vivo 1906 ip=192.168.55.95 fp=
+2026-12-01 14:43:29 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=file_view
+2026-12-01 14:43:29 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=permission_denied | scope=file_view
+2026-12-01 14:44:10 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:44:24 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_stop | stopped
+2026-12-01 14:44:28 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=vip_requested | scopes=['file_view', 'desktop_view', 'file_modify', 'file_delete', 'remote_input', 'power_control'] reason=Remote PC administration from my Android device
+2026-12-01 14:44:29 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=vip_approved | scopes=['file_view', 'desktop_view', 'file_modify', 'file_delete', 'remote_input', 'power_control']
+2026-12-01 14:44:36 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=False
+2026-12-01 14:44:41 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:44:41 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=True
+2026-12-01 14:44:43 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=False
+2026-12-01 14:44:43 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=False
+2026-12-01 14:44:44 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:44:44 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=True
+2026-12-01 14:44:44 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=False
+2026-12-01 14:44:45 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=False
+2026-12-01 14:44:46 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_control_toggle | enabled=True
+2026-12-01 14:44:46 | device=android-fcd20f01-657a-47a3-9b12-8311561305f2 | action=desktop_stream_start | quality=high control=True

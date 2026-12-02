@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "CONNECTO Chrome Tab Bridge",
+  "version": "1.0.0",
+  "description": "Opt-in privacy-preserving tab metadata bridge for CONNECTO PC Activity Monitor (no history, cookies, or page scraping).",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "optional_permissions": [
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CONNECTO Tab Bridge"
+  }
+}

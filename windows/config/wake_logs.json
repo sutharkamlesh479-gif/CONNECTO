@@ -1,0 +1,92 @@
+[
+  {
+    "ts": 1796124068864,
+    "time_str": "2026-12-01 11:21:08",
+    "device_id": "dev-emg-only",
+    "device_name": "Tablet",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "vip_wake_not_authorized"
+  },
+  {
+    "ts": 1796124068853,
+    "time_str": "2026-12-01 11:21:08",
+    "device_id": "dev-wake-1",
+    "device_name": "",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "disallowed_action:shutdown"
+  },
+  {
+    "ts": 1796124068853,
+    "time_str": "2026-12-01 11:21:08",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "invalid_signature"
+  },
+  {
+    "ts": 1796124068844,
+    "time_str": "2026-12-01 11:21:08",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "Nonce already consumed (replay detected)."
+  },
+  {
+    "ts": 1796124068841,
+    "time_str": "2026-12-01 11:21:08",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "started",
+    "reason": "authorized_vip_wake"
+  },
+  {
+    "ts": 1796123892489,
+    "time_str": "2026-12-01 11:18:12",
+    "device_id": "dev-emg-only",
+    "device_name": "Tablet",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "vip_wake_not_authorized"
+  },
+  {
+    "ts": 1796123892452,
+    "time_str": "2026-12-01 11:18:12",
+    "device_id": "dev-wake-1",
+    "device_name": "",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "disallowed_action:shutdown"
+  },
+  {
+    "ts": 1796123892451,
+    "time_str": "2026-12-01 11:18:12",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "invalid_signature"
+  },
+  {
+    "ts": 1796123892425,
+    "time_str": "2026-12-01 11:18:12",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "rejected",
+    "reason": "Nonce already consumed (replay detected)."
+  },
+  {
+    "ts": 1796123892424,
+    "time_str": "2026-12-01 11:18:12",
+    "device_id": "dev-wake-1",
+    "device_name": "Pixel 9",
+    "source": "lan",
+    "status": "started",
+    "reason": "authorized_vip_wake"
+  }
+]
